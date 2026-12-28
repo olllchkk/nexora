@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 848" width="600" height="848">
+  <rect width="600" height="848" fill="#FAF4EC"/>
+  <rect width="600" height="10" fill="#DF5348"/>
+  <text x="42" y="48" fill="#DF5348" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="800">ГОЛОВНЕ ПРАВИЛО</text>
+  <text x="42" y="88" fill="#1F2937" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="900">Три кроки, які вас захистять</text>
+  <text x="42" y="118" fill="#4B5563" font-family="Inter, Arial, sans-serif" font-size="14">Це найважливіша сторінка посібника.</text>
+  <rect x="42" y="148" width="516" height="110" rx="16" fill="#FCECEB"/>
+  <circle cx="88" cy="203" r="24" fill="#DF5348"/><text x="88" y="210" text-anchor="middle" fill="#fff" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="900">1</text>
+  <text x="134" y="190" fill="#DF5348" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="900">ЗУПИНИСЬ</text>
+  <text x="134" y="216" fill="#1F2937" font-family="Inter, Arial, sans-serif" font-size="13">Не натискайте, не платіть, не пересилайте.</text>
+  <rect x="42" y="278" width="516" height="110" rx="16" fill="#FDF6E7"/>
+  <circle cx="88" cy="333" r="24" fill="#EAA236"/><text x="88" y="340" text-anchor="middle" fill="#fff" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="900">2</text>
+  <text x="134" y="320" fill="#EAA236" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="900">ПЕРЕВІР</text>
+  <text x="134" y="346" fill="#1F2937" font-family="Inter, Arial, sans-serif" font-size="13">Знайдіть інше надійне джерело.</text>
+  <rect x="42" y="408" width="516" height="110" rx="16" fill="#E8F5F0"/>
+  <circle cx="88" cy="463" r="24" fill="#147D64"/><text x="88" y="470" text-anchor="middle" fill="#fff" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="900">3</text>
+  <text x="134" y="450" fill="#147D64" font-family="Inter, Arial, sans-serif" font-size="18" font-weight="900">ЗАПИТАЙ</text>
+  <text x="134" y="476" fill="#1F2937" font-family="Inter, Arial, sans-serif" font-size="13">Покажіть рідним чи знайомим: «Це правда?»</text>
+  <rect x="42" y="544" width="516" height="68" rx="12" fill="#E5E7EB"/>
+  <text x="64" y="584" fill="#1F2937" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="800">Чесна людина зачекає. Шахрай буде квапити.</text>
+</svg>

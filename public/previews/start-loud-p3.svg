@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 848" width="600" height="848">
+  <rect width="600" height="848" fill="#FAF4EC"/>
+  <rect x="48" y="36" width="32" height="5" fill="#D54B35"/>
+  <text x="48" y="88" fill="#462542" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="900">Зміст (60 сторінок)</text>
+  <g font-family="Inter, Arial, sans-serif" font-size="18" font-weight="800">
+    <text x="48" y="155" fill="#D54B35">01</text><text x="95" y="155" fill="#1F2937">Чому саме ти</text>
+    <text x="48" y="215" fill="#D54B35">02</text><text x="95" y="215" fill="#1F2937">Страх осуду</text>
+    <text x="48" y="275" fill="#D54B35">03</text><text x="95" y="275" fill="#1F2937">Твоя ніша (чотири кола пошуку)</text>
+    <text x="48" y="335" fill="#D54B35">04</text><text x="95" y="335" fill="#1F2937">Аудиторія та голос</text>
+    <text x="48" y="395" fill="#D54B35">05</text><text x="95" y="395" fill="#1F2937">Контент без вигорання</text>
+    <text x="48" y="455" fill="#D54B35">06</text><text x="95" y="455" fill="#1F2937">30 днів і далі (трекер, статистика, перші гроші)</text>
+  </g>
+</svg>

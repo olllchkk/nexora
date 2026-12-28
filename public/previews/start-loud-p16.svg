@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 848" width="600" height="848">
+  <rect width="600" height="848" fill="#FAF4EC"/>
+  <rect x="48" y="36" width="32" height="5" fill="#D54B35"/>
+  <text x="48" y="88" fill="#462542" font-family="Inter, Arial, sans-serif" font-size="30" font-weight="900">Драбина сміливості</text>
+  <text x="48" y="122" fill="#4B5563" font-family="Inter, Arial, sans-serif" font-size="14">Не стрибай одразу в прямий ефір. Піднімайся сходинками.</text>
+  <rect x="48" y="156" width="504" height="34" fill="#462542"/>
+  <text x="64" y="178" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700">Крок</text>
+  <text x="120" y="178" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700">Дія</text>
+  <g font-family="Inter, Arial, sans-serif" font-size="13" fill="#1F2937">
+    <rect x="48" y="190" width="504" height="38" fill="#EFE7DA"/><text x="64" y="214">1</text><text x="120" y="214">Записати відео для себе й переглянути один раз</text>
+    <rect x="48" y="228" width="504" height="38" fill="#FFFFFF"/><text x="64" y="252">2</text><text x="120" y="252">Надіслати чернетку людині, якій довіряєш</text>
+    <rect x="48" y="266" width="504" height="38" fill="#EFE7DA"/><text x="64" y="290">3</text><text x="120" y="290">Опублікувати текст або фото для близьких друзів</text>
+    <rect x="48" y="304" width="504" height="38" fill="#FFFFFF"/><text x="64" y="328">4</text><text x="120" y="328">Зробити публічний допис без свого обличчя</text>
+    <rect x="48" y="342" width="504" height="38" fill="#EFE7DA"/><text x="64" y="366">5</text><text x="120" y="366">Записати голос поверх відео</text>
+    <rect x="48" y="380" width="504" height="38" fill="#FFFFFF"/><text x="64" y="404">6</text><text x="120" y="404">З'явитися в кадрі на 10–15 секунд</text>
+    <rect x="48" y="418" width="504" height="38" fill="#EFE7DA"/><text x="64" y="442">7</text><text x="120" y="442">Поділитися особистою думкою й відповісти на коментарі</text>
+    <rect x="48" y="456" width="504" height="38" fill="#FFFFFF"/><text x="64" y="480">8</text><text x="120" y="480">Провести короткий прямий ефір</text>
+  </g>
+</svg>

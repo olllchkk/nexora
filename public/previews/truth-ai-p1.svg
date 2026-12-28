@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 848" width="600" height="848">
+  <rect width="600" height="848" fill="#213456"/>
+  <circle cx="520" cy="70" r="150" fill="#147D64"/>
+  <circle cx="60" cy="740" r="105" fill="#DF5348"/>
+  <circle cx="520" cy="720" r="65" fill="#EAA236"/>
+  <text x="42" y="74" fill="#EAA236" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="800">НАВЧАЛЬНИЙ ПОСІБНИК</text>
+  <text x="42" y="185" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="52" font-weight="900">Не все,</text>
+  <text x="42" y="245" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="52" font-weight="900">що бачите,</text>
+  <text x="42" y="305" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="52" font-weight="900">правда</text>
+  <text x="42" y="355" fill="#E5E7EB" font-family="Inter, Arial, sans-serif" font-size="17">Як сприймати штучний інтелект,</text>
+  <text x="42" y="379" fill="#E5E7EB" font-family="Inter, Arial, sans-serif" font-size="17">розпізнавати підробки й не дати себе обдурити</text>
+  <rect x="148" y="455" width="304" height="205" rx="22" fill="#FAF4EC"/>
+  <circle cx="235" cy="532" r="32" fill="#E5D5C5"/>
+  <rect x="206" y="572" width="58" height="48" rx="20" fill="#147D64"/>
+  <rect x="315" y="482" width="110" height="150" rx="14" fill="#FFFFFF" stroke="#213456" stroke-width="5"/>
+  <circle cx="370" cy="536" r="24" fill="#DF5348"/>
+  <text x="370" y="544" text-anchor="middle" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="900">?</text>
+  <text x="370" y="586" text-anchor="middle" fill="#213456" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="800">Це правда?</text>
+  <text x="300" y="795" text-anchor="middle" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="13">Для людей старшого віку · просто, великим шрифтом, на прикладах</text>
+</svg>

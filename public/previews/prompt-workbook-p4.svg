@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 848" width="600" height="848">
+  <defs>
+    <pattern id="grid4" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="600" height="848" fill="#14161D"/>
+  <rect width="600" height="848" fill="url(#grid4)"/>
+  <rect x="0" y="0" width="600" height="10" fill="#FF6B1A"/>
+
+  <text x="40" y="48" fill="#FF6B1A" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700">// 01 • ТЕОРІЯ</text>
+  <text x="40" y="88" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="900">6 ДЕТАЛЕЙ СИЛЬНОГО ПРОМПТУ</text>
+
+  <!-- Table -->
+  <rect x="40" y="114" width="520" height="32" fill="#FF6B1A"/>
+  <text x="54" y="135" fill="#14161D" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="800">Деталь</text>
+  <text x="190" y="135" fill="#14161D" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="800">Питання до себе</text>
+
+  <g font-family="Inter, Arial, sans-serif" font-size="13" fill="#E5E7EB">
+    <rect x="40" y="146" width="520" height="36" fill="#1B1E27" stroke="#2D3240"/>
+    <text x="54" y="169">Мета</text><text x="190" y="169">Що я хочу отримати й для чого?</text>
+    <rect x="40" y="182" width="520" height="36" fill="#181B23" stroke="#2D3240"/>
+    <text x="54" y="205">Контекст</text><text x="190" y="205">Що треба знати про ситуацію?</text>
+    <rect x="40" y="218" width="520" height="36" fill="#1B1E27" stroke="#2D3240"/>
+    <text x="54" y="241">Аудиторія</text><text x="190" y="241">Хто це читатиме?</text>
+    <rect x="40" y="254" width="520" height="36" fill="#181B23" stroke="#2D3240"/>
+    <text x="54" y="277">Матеріали</text><text x="190" y="277">Які дані, тексти чи файли дати?</text>
+    <rect x="40" y="290" width="520" height="36" fill="#1B1E27" stroke="#2D3240"/>
+    <text x="54" y="313">Обмеження</text><text x="190" y="313">Обсяг, тон, чого не робити й чому?</text>
+    <rect x="40" y="326" width="520" height="36" fill="#181B23" stroke="#2D3240"/>
+    <text x="54" y="349">Формат</text><text x="190" y="349">Список, таблиця, лист, код?</text>
+  </g>
+
+  <rect x="40" y="388" width="520" height="84" rx="8" fill="#1E222D" stroke="#2D3240"/>
+  <text x="60" y="416" fill="#FF6B1A" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="800">НЕ ТРЕБА ВСІ ШІСТЬ ЩОРАЗУ</text>
+  <text x="60" y="440" fill="#E5E7EB" font-family="Inter, Arial, sans-serif" font-size="13">Для простого питання вистачить одного речення. Чим дорожча</text>
+  <text x="60" y="458" fill="#E5E7EB" font-family="Inter, Arial, sans-serif" font-size="13">помилка й складніша задача, тим більше деталей.</text>
+
+  <rect x="40" y="502" width="22" height="6" fill="#FF6B1A"/>
+  <text x="72" y="510" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="800">ТЕСТ КОЛЕГИ</text>
+  <text x="40" y="538" fill="#E5E7EB" font-family="Inter, Arial, sans-serif" font-size="13">Віддай свій промпт людині не в темі. Якщо вона почне</text>
+  <text x="40" y="558" fill="#E5E7EB" font-family="Inter, Arial, sans-serif" font-size="13">перепитувати, модель теж буде вгадувати.</text>
+
+  <text x="40" y="824" fill="#6B7280" font-family="Inter, Arial, sans-serif" font-size="11">ПРОМПТ // ВОРКБУК</text>
+  <text x="546" y="824" fill="#6B7280" font-family="Inter, Arial, sans-serif" font-size="11">04</text>
+</svg>

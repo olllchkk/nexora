@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 848" width="600" height="848">
+  <rect width="600" height="848" fill="#3B4DF5"/>
+
+  <text x="42" y="135" fill="#C8F53D" font-family="Inter, Arial, sans-serif" font-size="80" font-weight="900">SMM</text>
+  <text x="42" y="218" fill="#C8F53D" font-family="Inter, Arial, sans-serif" font-size="80" font-weight="900">БЕЗ</text>
+  <text x="42" y="301" fill="#C8F53D" font-family="Inter, Arial, sans-serif" font-size="78" font-weight="900">КРІНЖУ</text>
+
+  <text x="42" y="362" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="700">Воркбук: ідеї, план, тренди, дизайн, тексти, цифри й</text>
+  <text x="42" y="386" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="16" font-weight="700">нерви</text>
+
+  <!-- Neon-lime line-art dog with flowers -->
+  <g fill="none" stroke="#C8F53D" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Head & ears -->
+    <path d="M 275 510 C 265 445, 315 415, 375 420 C 435 425, 470 465, 465 525 C 460 580, 440 620, 405 635 C 370 650, 320 635, 295 595 Z"/>
+    <!-- Left ear -->
+    <path d="M 285 475 C 245 485, 215 535, 230 570 C 245 585, 275 565, 285 535"/>
+    <!-- Right ear -->
+    <path d="M 455 475 C 495 495, 515 545, 495 580 C 475 595, 455 565, 455 535"/>
+    <!-- Eyes -->
+    <circle cx="325" cy="500" r="8" fill="#C8F53D"/>
+    <circle cx="420" cy="510" r="8" fill="#C8F53D"/>
+    <!-- Nose -->
+    <ellipse cx="372" cy="560" rx="28" ry="20" fill="#C8F53D"/>
+    <!-- Body -->
+    <path d="M 295 595 C 265 660, 260 740, 280 815"/>
+    <path d="M 440 615 C 455 680, 455 750, 435 815"/>
+    <!-- Paw holding flowers -->
+    <rect x="335" y="675" width="78" height="90" rx="28" fill="#3B4DF5" stroke="#C8F53D" stroke-width="6"/>
+    <line x1="352" y1="705" x2="395" y2="705"/>
+    <line x1="352" y1="730" x2="395" y2="730"/>
+    <!-- Flower stems & blooms -->
+    <path d="M 385 675 L 430 570"/>
+    <path d="M 398 675 L 475 615"/>
+    <circle cx="435" cy="555" r="22" fill="#3B4DF5"/>
+    <circle cx="435" cy="555" r="8" fill="#C8F53D"/>
+    <circle cx="485" cy="605" r="20" fill="#3B4DF5"/>
+    <circle cx="485" cy="605" r="7" fill="#C8F53D"/>
+  </g>
+</svg>

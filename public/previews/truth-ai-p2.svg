@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 848" width="600" height="848">
+  <rect width="600" height="848" fill="#FAF4EC"/>
+  <rect width="600" height="10" fill="#147D64"/>
+  <text x="42" y="48" fill="#147D64" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="800">ВСТУП</text>
+  <text x="42" y="88" fill="#1F2937" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="900">Як читати цей посібник</text>
+  <rect x="42" y="130" width="516" height="58" rx="12" fill="#E8F5F0" stroke="#147D64"/>
+  <text x="64" y="155" fill="#1F2937" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="800">Зелений: безпечно</text>
+  <text x="64" y="175" fill="#374151" font-family="Inter, Arial, sans-serif" font-size="12">Так робити добре.</text>
+  <rect x="42" y="200" width="516" height="58" rx="12" fill="#FDF6E7" stroke="#EAA236"/>
+  <text x="64" y="225" fill="#1F2937" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="800">Жовтий: увага</text>
+  <text x="64" y="245" fill="#374151" font-family="Inter, Arial, sans-serif" font-size="12">Спочатку перевірте.</text>
+  <rect x="42" y="270" width="516" height="58" rx="12" fill="#FCECEB" stroke="#DF5348"/>
+  <text x="64" y="295" fill="#1F2937" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="800">Червоний: небезпека</text>
+  <text x="64" y="315" fill="#374151" font-family="Inter, Arial, sans-serif" font-size="12">Зупиніться.</text>
+  <text x="42" y="370" fill="#1F2937" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="900">Зміст (30 сторінок)</text>
+  <g font-family="Inter, Arial, sans-serif" font-size="13" fill="#1F2937">
+    <text x="42" y="405">Що таке ШІ і де він є · Головне правило</text>
+    <text x="42" y="435">Підроблені фото й відео · Дзвінки та повідомлення</text>
+    <text x="42" y="465">Шахрайські пастки · Фальшиві новини</text>
+    <text x="42" y="495">Як перевіряти · Якщо вас обдурили · Тест і пам'ятка</text>
+  </g>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 848" width="600" height="848">
+  <rect width="600" height="130" fill="#0B0B0F"/>
+  <text x="40" y="68" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="34" font-weight="900">Зміст</text>
+  <text x="40" y="98" fill="#D1D5DB" font-family="Inter, Arial, sans-serif" font-size="14">60 сторінок: від основ до власного проєкту</text>
+  <rect y="130" width="600" height="718" fill="#FFFFFF"/>
+  <g font-family="Inter, Arial, sans-serif" fill="#111827">
+    <text x="40" y="176" font-size="15" font-weight="800">Частина 1. Основи</text><text x="540" y="176" font-size="14" font-weight="700">4</text>
+    <text x="40" y="204" font-size="13">Як ШІ створює зображення · Інструменти · Формули</text>
+    <text x="40" y="226" font-size="13">Світло · Камера й ракурс · Стиль і колір · Композиція</text>
+    <text x="40" y="276" font-size="15" font-weight="800">Частина 2. Фотопромти (18 тем, 54 запити)</text><text x="535" y="276" font-size="14" font-weight="700">15</text>
+    <text x="40" y="304" font-size="13">Портрети · Fashion · Предметна зйомка · Food · Інтер'єр</text>
+    <text x="40" y="326" font-size="13">Постери · Обкладинки · Логотипи · 3D · Редагування</text>
+    <text x="40" y="376" font-size="15" font-weight="800">Частина 3. Відеопромти (28 сцен)</text><text x="535" y="376" font-size="14" font-weight="700">34</text>
+    <text x="40" y="404" font-size="13">Рух камери · Реклама продукту · Fashion Reels · Кіно</text>
+    <text x="40" y="426" font-size="13">Анімація · Переходи «до / після» · Оживити фото</text>
+    <text x="40" y="476" font-size="15" font-weight="800">Частина 4. Практика та підсумок</text><text x="535" y="476" font-size="14" font-weight="700">52</text>
+  </g>
+</svg>

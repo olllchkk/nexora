@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 848" width="600" height="848">
+  <rect width="600" height="848" fill="#F2F0EA"/>
+  <rect width="14" height="848" fill="#173BE8"/>
+
+  <text x="42" y="38" fill="#173BE8" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="700">ШПАРГАЛКА</text>
+  <text x="498" y="38" fill="#4B5563" font-family="monospace" font-size="11">[ 49 / 50 ]</text>
+  <line x1="42" y1="48" x2="558" y2="48" stroke="#14161D" stroke-width="1"/>
+
+  <text x="42" y="92" fill="#14161D" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="900">Все на одній сторінці</text>
+
+  <rect x="42" y="114" width="516" height="30" fill="#173BE8"/>
+  <g font-family="Inter, Arial, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">
+    <text x="54" y="133">Дія</text>
+    <text x="155" y="133">Claude Code</text>
+    <text x="295" y="133">Codex</text>
+    <text x="435" y="133">Antigravity</text>
+  </g>
+
+  <g font-family="Inter, Arial, sans-serif" font-size="12" fill="#14161D">
+    <rect x="42" y="144" width="516" height="32" fill="#FFFFFF" stroke="#D1D5DB"/>
+    <text x="54" y="164">запуск</text><text x="155" y="164">claude</text><text x="295" y="164">codex</text><text x="435" y="164">agy</text>
+    <rect x="42" y="176" width="516" height="32" fill="#FFFFFF" stroke="#D1D5DB"/>
+    <text x="54" y="196">правила</text><text x="155" y="196">CLAUDE.md</text><text x="295" y="196">AGENTS.md</text><text x="435" y="196">AGENTS.md</text>
+    <rect x="42" y="208" width="516" height="32" fill="#FFFFFF" stroke="#D1D5DB"/>
+    <text x="54" y="228">стиснути</text><text x="155" y="228">/compact</text><text x="295" y="228">/compact</text><text x="435" y="228">/compact</text>
+    <rect x="42" y="240" width="516" height="32" fill="#FFFFFF" stroke="#D1D5DB"/>
+    <text x="54" y="260">зміни</text><text x="155" y="260">git diff</text><text x="295" y="260">/diff</text><text x="435" y="260">Review / git diff</text>
+    <rect x="42" y="272" width="516" height="32" fill="#FFFFFF" stroke="#D1D5DB"/>
+    <text x="54" y="292">план</text><text x="155" y="292">Shift+Tab</text><text x="295" y="292">/plan</text><text x="435" y="292">/plan</text>
+  </g>
+
+  <rect x="42" y="328" width="516" height="72" rx="8" fill="#111322"/>
+  <text x="58" y="352" fill="#9CA3AF" font-family="monospace" font-size="10">універсальний промпт</text>
+  <text x="58" y="372" fill="#E5E7EB" font-family="monospace" font-size="11">Задача: [що]. Для кого: [хто]. Контекст: @[файли].</text>
+  <text x="58" y="388" fill="#E5E7EB" font-family="monospace" font-size="11">Готово, коли: [перевірка]. Спочатку план.</text>
+
+  <rect x="42" y="422" width="516" height="66" fill="#173BE8"/>
+  <text x="58" y="446" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="800">ТРИ ПРАВИЛА</text>
+  <text x="58" y="468" fill="#E0E7FF" font-family="Inter, Arial, sans-serif" font-size="12">Коміт перед експериментом. План перед великою зміною. Перевірка перед «готово».</text>
+
+  <text x="42" y="818" fill="#6B7280" font-family="monospace" font-size="11">vibecoding.workbook</text>
+</svg>

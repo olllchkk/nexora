@@ -1,0 +1,46 @@
+:root {
+  /* Dark shell & surfaces */
+  --nx-bg-dark: #111124;
+  --nx-surface-dark: #19192E;
+  --nx-surface-elevated: #222237;
+
+  /* Light surface */
+  --nx-bg-light: #F5F4FA;
+
+  /* Brand & semantic accents */
+  --nx-primary: #8065FF;
+  --nx-info: #3C9EFF;
+  --nx-lime: #B8F36A;
+  --nx-coral: #FF795C;
+  --nx-amber: #FF9B54;
+
+  /* Text */
+  --nx-text-light: #F5F4FA;
+  --nx-text-muted-dark: #9B9BC2;
+  --nx-text-dark: #111124;
+  --nx-text-muted-light: #525270;
+
+  /* Borders */
+  --nx-border-dark: rgba(255, 255, 255, 0.1);
+  --nx-border-light: rgba(17, 17, 36, 0.1);
+}
+
+.nx-dark-shell {
+  background-color: var(--nx-bg-dark);
+  color: var(--nx-text-light);
+}
+
+.nx-light-surface {
+  background-color: var(--nx-bg-light);
+  color: var(--nx-text-dark);
+}
+
+.nx-card-dark {
+  background-color: var(--nx-surface-dark);
+  border: 1px solid var(--nx-border-dark);
+}
+
+.nx-card-elevated {
+  background-color: var(--nx-surface-elevated);
+  border: 1px solid var(--nx-border-dark);
+}

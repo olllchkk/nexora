@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 848" width="600" height="848">
+  <rect width="600" height="848" fill="#FAF4EC"/>
+  <rect width="600" height="12" fill="#FF61A6"/>
+
+  <rect x="40" y="34" width="110" height="22" rx="11" fill="#141414"/>
+  <text x="95" y="49" text-anchor="middle" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="10" font-weight="800">02 · ШПАРГАЛКА</text>
+
+  <text x="40" y="96" fill="#141414" font-family="Inter, Arial, sans-serif" font-size="30" font-weight="900">Хуки: перші 2 секунди</text>
+  <text x="40" y="122" fill="#6B7280" font-family="Inter, Arial, sans-serif" font-size="12" font-style="italic">Якщо старт нудний, найкрутіший фінал ніхто не побачить.</text>
+
+  <rect x="40" y="144" width="516" height="30" fill="#FF61A6" stroke="#141414"/>
+  <text x="52" y="164" fill="#141414" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="800">Тип</text>
+  <text x="170" y="164" fill="#141414" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="800">Шаблон</text>
+
+  <g font-family="Inter, Arial, sans-serif" font-size="12" fill="#141414">
+    <rect x="40" y="174" width="516" height="32" fill="#FFFFFF" stroke="#141414"/>
+    <text x="52" y="194">Інтрига</text><text x="170" y="194">«Ніхто не говорить про це, але...»</text>
+    <rect x="40" y="206" width="516" height="32" fill="#FFFFFF" stroke="#141414"/>
+    <text x="52" y="226">Біль</text><text x="170" y="226">«Знову 200 переглядів? Дивись»</text>
+    <rect x="40" y="238" width="516" height="32" fill="#FFFFFF" stroke="#141414"/>
+    <text x="52" y="258">Спір</text><text x="170" y="258">«Непопулярна думка: ...»</text>
+    <rect x="40" y="270" width="516" height="32" fill="#FFFFFF" stroke="#141414"/>
+    <text x="52" y="290">Обіцянка</text><text x="170" y="290">«За 15 секунд покажу, як ...»</text>
+    <rect x="40" y="302" width="516" height="32" fill="#FFFFFF" stroke="#141414"/>
+    <text x="52" y="322">Ситуація</text><text x="170" y="322">«Коли клієнт пише “є правочка”»</text>
+    <rect x="40" y="334" width="516" height="32" fill="#FFFFFF" stroke="#141414"/>
+    <text x="52" y="354">Результат</text><text x="170" y="354">«Було отак. Стало отак»</text>
+  </g>
+
+  <rect x="44" y="392" width="516" height="62" rx="14" fill="#141414"/>
+  <rect x="40" y="388" width="516" height="62" rx="14" fill="#FF8C3B" stroke="#141414" stroke-width="2"/>
+  <text x="58" y="413" fill="#141414" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="800">Не будь клікбейтером</text>
+  <text x="58" y="434" fill="#141414" font-family="Inter, Arial, sans-serif" font-size="12">Хук обіцяє, відео віддає. Обманеш раз, і тебе свайпатимуть на автоматі.</text>
+
+  <text x="40" y="820" fill="#6B7280" font-family="Inter, Arial, sans-serif" font-size="11">SMM без крінжу · 10</text>
+</svg>

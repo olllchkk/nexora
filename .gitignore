@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+
+# Next.js build output
+.next/
+out/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# TypeScript
+tsconfig.tsbuildinfo
+next-env.d.ts
+
+# OS & logs
+.DS_Store
+*.log
+
+# Private paid PDFs (sent manually via Telegram)
+storage/private/

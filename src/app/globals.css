@@ -1,0 +1,9 @@
+@import "tailwindcss";
+@import "../lib/nexora/tokens.css";
+
+body {
+  background-color: var(--nx-bg-dark);
+  color: var(--nx-text-light);
+  font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 848" width="600" height="848">
+  <rect width="600" height="500" fill="#173BE8"/>
+  <rect y="500" width="600" height="348" fill="#F2F0EA"/>
+
+  <text x="42" y="50" fill="#E0E7FF" font-family="Inter, Arial, sans-serif" font-size="11" font-weight="600">ПРАКТИЧНИЙ ВОРКБУК / 50 сторінок</text>
+  <text x="42" y="195" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="88" font-weight="900">ВАЙБ</text>
+  <text x="42" y="285" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="76" font-weight="900">КОДИНГ</text>
+  <text x="42" y="340" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="700">Claude Code • Codex • Antigravity</text>
+  <text x="42" y="372" fill="#E0E7FF" font-family="Inter, Arial, sans-serif" font-size="14">Від ідеї до робочого продукту, навіть якщо ти не програміст</text>
+
+  <!-- 4 boxes -->
+  <rect x="42" y="545" width="116" height="84" fill="#173BE8"/>
+  <text x="54" y="575" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="800">Ідея</text>
+  <text x="54" y="596" fill="#DBEAFE" font-family="Inter, Arial, sans-serif" font-size="11">що болить</text>
+
+  <rect x="174" y="545" width="116" height="84" fill="#FFFFFF" stroke="#14161D" stroke-width="1.5"/>
+  <text x="186" y="575" fill="#14161D" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="800">План</text>
+  <text x="186" y="596" fill="#6B7280" font-family="Inter, Arial, sans-serif" font-size="11">як зробимо</text>
+
+  <rect x="306" y="545" width="116" height="84" fill="#FFFFFF" stroke="#14161D" stroke-width="1.5"/>
+  <text x="318" y="575" fill="#14161D" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="800">Код</text>
+  <text x="318" y="596" fill="#6B7280" font-family="Inter, Arial, sans-serif" font-size="11">агент пише</text>
+
+  <rect x="438" y="545" width="118" height="84" fill="#FFFFFF" stroke="#14161D" stroke-width="1.5"/>
+  <text x="450" y="575" fill="#14161D" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="800">Перевірка</text>
+  <text x="450" y="596" fill="#6B7280" font-family="Inter, Arial, sans-serif" font-size="11">ти вирішуєш</text>
+
+  <!-- Terminal -->
+  <rect x="42" y="652" width="514" height="88" rx="10" fill="#111322"/>
+  <circle cx="58" cy="668" r="3.5" fill="#173BE8"/>
+  <circle cx="70" cy="668" r="3.5" fill="#4B5563"/>
+  <circle cx="82" cy="668" r="3.5" fill="#4B5563"/>
+  <text x="58" y="694" fill="#E5E7EB" font-family="monospace" font-size="12">$ claude</text>
+  <text x="58" y="711" fill="#E5E7EB" font-family="monospace" font-size="12">$ codex</text>
+  <text x="58" y="728" fill="#E5E7EB" font-family="monospace" font-size="12">$ agy</text>
+</svg>

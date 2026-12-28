@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 848" width="600" height="848">
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="600" height="848" fill="#14161D"/>
+  <rect width="600" height="848" fill="url(#grid)"/>
+
+  <text x="44" y="64" fill="#FF6B1A" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="1.5">// ПРАКТИЧНИЙ ВОРКБУК</text>
+
+  <text x="44" y="148" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="56" font-weight="900">ПРОМПТ.</text>
+  <text x="44" y="214" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="56" font-weight="900">ТОЧНО</text>
+  <text x="44" y="280" fill="#FFFFFF" font-family="Inter, Arial, sans-serif" font-size="56" font-weight="900">В ЦІЛЬ</text>
+
+  <text x="44" y="330" fill="#9CA3AF" font-family="Inter, Arial, sans-serif" font-size="17">Як ставити задачі ШІ, щоб отримувати</text>
+  <text x="44" y="354" fill="#9CA3AF" font-family="Inter, Arial, sans-serif" font-size="17">результат, а не воду</text>
+
+  <!-- Terminal/prompt card -->
+  <rect x="64" y="492" width="260" height="190" rx="14" fill="#1E222D" stroke="#303647" stroke-width="2"/>
+  <circle cx="82" cy="512" r="4" fill="#FF6B1A"/>
+  <circle cx="96" cy="512" r="4" fill="#4B5563"/>
+  <circle cx="110" cy="512" r="4" fill="#4B5563"/>
+  <rect x="145" y="535" width="145" height="11" rx="5.5" fill="#FF6B1A"/>
+  <rect x="82" y="560" width="198" height="9" rx="4.5" fill="#374151"/>
+  <rect x="82" y="580" width="145" height="9" rx="4.5" fill="#374151"/>
+  <rect x="184" y="602" width="106" height="11" rx="5.5" fill="#FF6B1A"/>
+  <rect x="82" y="628" width="170" height="9" rx="4.5" fill="#374151"/>
+
+  <!-- Target icon -->
+  <circle cx="460" cy="515" r="76" fill="none" stroke="#FF6B1A" stroke-width="2"/>
+  <circle cx="460" cy="515" r="44" fill="none" stroke="#FF6B1A" stroke-width="2"/>
+  <circle cx="460" cy="515" r="7" fill="#FF6B1A"/>
+  <line x1="460" y1="415" x2="460" y2="615" stroke="#FF6B1A" stroke-width="1.5" stroke-opacity="0.7"/>
+  <line x1="360" y1="515" x2="560" y2="515" stroke="#FF6B1A" stroke-width="1.5" stroke-opacity="0.7"/>
+
+  <!-- Orange diagonal bottom -->
+  <polygon points="0,726 600,625 600,848 0,848" fill="#FF6B1A"/>
+  <text x="44" y="795" fill="#14161D" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="900" letter-spacing="1">ТЕОРІЯ • ШАБЛОНИ • ТРЕНУВАННЯ</text>
+</svg>
